@@ -58,7 +58,7 @@ def main():
         if command == 'fib':
             result = calculate_fibonacci(n)
             print(f"Число Фибоначчи для N={n}: {result}")
-        else:  # command == 'dec'
+        else:
             result = decagonal_number(n)
             print(f"Десятиугольное число для N={n}: {result}")
     except ValueError as e:
