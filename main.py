@@ -14,7 +14,6 @@ def print_usage():
     print("Допускаются только цифры 0-9, без букв и других символов.")
 
 def parse_number(raw_input: str) -> int:
-    # Разрешаем только цифры. Пробелы по краям — не ошибка.
     cleaned = raw_input.strip()
 
     if not cleaned:
